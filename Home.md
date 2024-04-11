@@ -3,7 +3,7 @@
 ## TODOs:
 
 1. Remove RPC Lib 
-2. Switch from Header-only to Library
+2. Create verbs version of Thallium
 3. Add Unit Tests
 4. Streamline configurations
    - Cleanup configuration fields
