@@ -2,12 +2,13 @@
 
 ## TODOs:
 
-1. Remove RPC Lib 
-2. Create verbs version of Thallium
-3. Add Unit Tests
-4. Streamline configurations
-   - Cleanup configuration fields
-   - Support for YAML
-   - Support for ENV Variables
-5. Support UCX Lib
-6. Hierarchical HCL Design
+1. [X] Remove RPClib.
+2. [X] Create Verbs and UCT version of Thallium.
+3. [ ] Add Catch2 Unit Tests.
+3. [ ] Add in-memory data structures with RMA.
+4. [ ] Streamline configurations.
+   - Cleanup configuration fields.
+   - Support for YAML.
+   - Support for ENV Variables.
+5. [ ] Support UCP Communication.
+6. [ ] Hierarchical HCL Design.
